@@ -1,0 +1,25 @@
+# Environment & secrets
+.env
+.env.*
+
+# Writable (session, logs, cache)
+writable/*
+!writable/.gitkeep
+!writable/index.html
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Composer / PHP
+vendor/
+composer.phar
+
+# Local DB dump
+SQL_FILE/
